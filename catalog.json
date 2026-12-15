@@ -1,0 +1,78 @@
+{
+  "description": "Personal categorized GitHub Skills Hub (non-Thai skills + external GitHub skill links)",
+  "local_categories": [
+    {
+      "category": "coding-and-trading",
+      "title": "เขียนโค้ด กราฟ และเทรด MT5",
+      "skills": [
+        {
+          "id": "master-code-and-chart-analyst",
+          "path": "skills/coding-and-trading/master-code-and-chart-analyst"
+        },
+        {
+          "id": "mt5-ea-semi-auto-architect",
+          "path": "skills/coding-and-trading/mt5-ea-semi-auto-architect"
+        }
+      ]
+    },
+    {
+      "category": "writing-and-language",
+      "title": "งานเขียน ภาษา และคอนเทนต์",
+      "skills": [
+        {
+          "id": "match-my-writing-style",
+          "path": "skills/writing-and-language/match-my-writing-style"
+        },
+        {
+          "id": "master-polyglot-linguist",
+          "path": "skills/writing-and-language/master-polyglot-linguist"
+        },
+        {
+          "id": "generate-fresh-ideas",
+          "path": "skills/writing-and-language/generate-fresh-ideas"
+        }
+      ]
+    },
+    {
+      "category": "productivity-and-decisions",
+      "title": "การตัดสินใจ ประชุม และจัดลำดับงาน",
+      "skills": [
+        {
+          "id": "get-more-perspectives",
+          "path": "skills/productivity-and-decisions/get-more-perspectives"
+        },
+        {
+          "id": "prep-for-meetings",
+          "path": "skills/productivity-and-decisions/prep-for-meetings"
+        },
+        {
+          "id": "focus-my-energy",
+          "path": "skills/productivity-and-decisions/focus-my-energy"
+        }
+      ]
+    }
+  ],
+  "external_github_skills": [
+    {
+      "id": "aihub-video-reels",
+      "repo": "https://github.com/itchampclub/AIhubSkill",
+      "note": "63 video/reel skills in 8 categories (on-demand hub)"
+    },
+    {
+      "id": "banana3-25d-parallax",
+      "repo": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "note": "60fps 2.5D parallax video from one image"
+    },
+    {
+      "id": "sfx-kit",
+      "repo": "https://github.com/wyzowl/sfx-kit",
+      "note": "320 CC0 sound effects with sync.at & under_voiceover_db"
+    },
+    {
+      "id": "monid",
+      "repo": "https://github.com/monid-ai/monid",
+      "skill_url": "https://monid.ai/SKILL.md",
+      "note": "OpenRouter for agent tools"
+    }
+  ]
+}
