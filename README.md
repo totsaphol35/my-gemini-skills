@@ -2,7 +2,7 @@
 
 คลังรวมสกิลจัดหมวดหมู่สำหรับใช้งานร่วมกับ Gemini แบบดึงใช้ตามงาน (On-Demand) โดยแยกสกิลภาษาไทยเก็บไว้ในแอป Gemini ตามเดิม
 
-## หมวดหมู่สกิลในคลังนี้ (8 สกิล)
+## หมวดหมู่สกิลในคลังนี้ (19 สกิล)
 
 ### 1. เขียนโค้ด กราฟ และเทรด MT5 (`skills/coding-and-trading/`)
 - `master-code-and-chart-analyst` — วิศวกรรมซอฟต์แวร์ โค้ด และวิเคราะห์กราฟเทคนิค
@@ -17,6 +17,22 @@
 - `get-more-perspectives` — จำลองบอร์ดผู้เชี่ยวชาญ 5 มุมช่วยตัดสินใจ
 - `prep-for-meetings` — สรุปข้อมูลก่อนประชุมใน 30 วินาที
 - `focus-my-energy` — จัดลำดับงานตามระดับพลังงานสมอง
+
+### 4. Day Trading หุ้นสหรัฐ (`skills/day-trading/`)
+
+ที่มา: https://github.com/Jakeschincariol/day-trader-skill (MIT ดูไฟล์ LICENSE)
+
+- `trader-alerts`
+- `trader-analyst`
+- `trader-broker`
+- `trader-budget`
+- `trader-entry`
+- `trader-exit`
+- `trader-news`
+- `trader-pelosi`
+- `trader-risk`
+- `trader-scanner`
+- `trader-timemachine`
 
 ## สกิลที่ผูกคลัง GitHub ภายนอกอยู่แล้ว (4 สกิล)
 - `aihub-video-reels` → https://github.com/itchampclub/AIhubSkill (63 สกิลทำคลิป 8 หมวด)

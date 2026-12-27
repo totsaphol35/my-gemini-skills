@@ -50,6 +50,56 @@
           "path": "skills/productivity-and-decisions/focus-my-energy"
         }
       ]
+    },
+    {
+      "category": "day-trading",
+      "title": "Day Trading (US stocks, by Jake Schincariol, MIT)",
+      "skills": [
+        {
+          "id": "trader-alerts",
+          "path": "skills/day-trading/trader-alerts"
+        },
+        {
+          "id": "trader-analyst",
+          "path": "skills/day-trading/trader-analyst"
+        },
+        {
+          "id": "trader-broker",
+          "path": "skills/day-trading/trader-broker"
+        },
+        {
+          "id": "trader-budget",
+          "path": "skills/day-trading/trader-budget"
+        },
+        {
+          "id": "trader-entry",
+          "path": "skills/day-trading/trader-entry"
+        },
+        {
+          "id": "trader-exit",
+          "path": "skills/day-trading/trader-exit"
+        },
+        {
+          "id": "trader-news",
+          "path": "skills/day-trading/trader-news"
+        },
+        {
+          "id": "trader-pelosi",
+          "path": "skills/day-trading/trader-pelosi"
+        },
+        {
+          "id": "trader-risk",
+          "path": "skills/day-trading/trader-risk"
+        },
+        {
+          "id": "trader-scanner",
+          "path": "skills/day-trading/trader-scanner"
+        },
+        {
+          "id": "trader-timemachine",
+          "path": "skills/day-trading/trader-timemachine"
+        }
+      ]
     }
   ],
   "external_github_skills": [
